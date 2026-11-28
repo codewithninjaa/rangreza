@@ -30,6 +30,6 @@ router.post('/coupons/validate', wrap((req, res) => {
 router.post('/orders', wrap((req, res) => res.status(201).json(O.createOrder(req.body || {}))));
 
 router.get('/credits', (_req, res) => res.json(credits));
-router.get('/config', (_req, res) => res.json({ freeShippingOver: O.FREE_SHIPPING_OVER, shippingFee: O.SHIPPING_FEE }));
+router.get('/config', (_req, res) => res.json({ freeShippingOver: O.FREE_SHIPPING_OVER, shippingFee: O.SHIPPING_FEE, ephemeralStorage: process.env.EPHEMERAL_STORAGE === 'true' }));
 
 module.exports = router;

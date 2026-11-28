@@ -50,6 +50,7 @@
   window.addEventListener('hashchange', route);
   async function boot(me) {
     $('#login').classList.add('hidden'); $('#app').classList.remove('hidden'); $('#who').textContent = me.email;
+    fetch('/api/config').then((r) => r.json()).then((c) => $('#ephemeralNote').classList.toggle('hidden', !c.ephemeralStorage)).catch(() => {});
     categories = await api('/categories'); route();
   }
 

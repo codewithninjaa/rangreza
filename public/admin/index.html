@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/app.css?v=4" />
+  <link rel="stylesheet" href="/css/app.css?v=5" />
   <link rel="stylesheet" href="/css/tokens.css?v=4" />
   <style>
     .card { background: #fff; border: 1px solid color-mix(in srgb, var(--zari) 35%, transparent); border-radius: 1rem; }
@@ -70,6 +70,9 @@
       </div>
     </aside>
     <main class="p-4 sm:p-8 min-w-0">
+      <p id="ephemeralNote" class="hidden mb-5 rounded-xl border border-haldi bg-haldi/15 px-4 py-3 text-sm" role="note">
+        <b>Demo hosting:</b> orders, stock, products and offers are temporary. They reset whenever the server redeploys, restarts or sleeps after 15 idle minutes.
+      </p>
       <div id="view" aria-live="polite"></div>
     </main>
   </div>
@@ -77,6 +80,6 @@
   <dialog id="dlg"><div id="dlgBody"></div></dialog>
   <div id="toasts" class="fixed bottom-5 right-5 z-[90] space-y-2"></div>
 
-  <script src="/admin/admin.js?v=2"></script>
+  <script src="/admin/admin.js?v=3"></script>
 </body>
 </html>
