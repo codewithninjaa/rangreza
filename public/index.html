@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rangreza — Handcrafted Ethnic Wear for Women</title>
+  <meta name="description" content="Sarees, lehengas, chaniya choli, kurtis, salwar suits and dupattas — handcrafted Indian ethnic wear for women." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/app.css?v=4" />
+  <link rel="stylesheet" href="/css/tokens.css?v=4" />
+</head>
+<body class="min-h-screen">
+  <a href="#shop" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-haldi focus:px-4 focus:py-2 focus:rounded-full">Skip to products</a>
+
+  <!-- Announcement bar -->
+  <div class="bg-sindoor-deep text-malmal text-center py-2 px-4 caption">
+    Free shipping over ₹2,999 &nbsp;·&nbsp; Festive edit is live &nbsp;·&nbsp; Easy 7-day returns
+  </div>
+
+  <!-- Nav -->
+  <header class="sticky top-0 z-40 bg-malmal/85 backdrop-blur border-b border-zari/30">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-baseline gap-2" aria-label="Rangreza home">
+        <span class="font-display text-3xl font-semibold text-sindoor">Rangreza</span>
+        <span class="font-deva text-sm text-zari hidden sm:inline">रंगरेज़</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-[.95rem]" aria-label="Primary">
+        <a class="hover:text-sindoor" href="#categories">Categories</a>
+        <a class="hover:text-sindoor" href="#shop">Shop</a>
+        <a class="hover:text-sindoor" href="#craft">Our Craft</a>
+        <a class="hover:text-sindoor" href="#newsletter">Journal</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <label class="relative hidden sm:block">
+          <span class="sr-only">Search products</span>
+          <input id="search" type="search" placeholder="Search silk, saree…" class="h-10 w-48 lg:w-60 rounded-full bg-sandal/70 border border-zari/30 pl-4 pr-4 text-sm placeholder:text-kajal/50" />
+        </label>
+        <button id="cartBtn" class="relative h-10 w-10 grid place-items-center rounded-full hover:bg-sandal" aria-label="Open cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 11H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span id="cartCount" class="absolute -top-0.5 -right-0.5 min-w-[1.15rem] h-[1.15rem] px-1 rounded-full bg-sindoor text-malmal text-[.65rem] grid place-items-center font-semibold">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="relative overflow-hidden jaali">
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="relative max-w-7xl mx-auto px-4 pt-12 pb-16 lg:pt-16 lg:pb-24 grid lg:grid-cols-[1.15fr_.85fr] gap-10 items-center">
+        <div>
+          <p class="caption text-sindoor flex items-center gap-3"><span class="font-deva normal-case tracking-normal text-base">रंगों की विरासत</span><span class="h-px w-10 bg-zari"></span>Festive Collection '26</p>
+          <h1 id="heroTitle" class="font-display text-[3.2rem] sm:text-7xl lg:text-[6.4rem] leading-[.95] font-semibold text-sindoor-deep mt-5" data-split>
+            Woven in tradition, <em class="shiny">worn</em> with pride.
+          </h1>
+          <p class="mt-6 max-w-xl text-lg text-kajal/80">Sarees, lehengas, kurtis and more — handcrafted by weavers and block-printers across India, made for the way you celebrate today.</p>
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a href="#shop" class="btn btn-primary" data-magnet>Shop the collection
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="#categories" class="btn btn-ghost" data-magnet>Browse categories</a>
+          </div>
+          <dl class="mt-12 grid grid-cols-3 max-w-md gap-6" id="stats">
+            <div><dt class="caption text-kajal/60">Artisans</dt><dd class="font-display text-4xl text-sindoor" data-count="1200" data-suffix="+">0</dd></div>
+            <div><dt class="caption text-kajal/60">Designs</dt><dd class="font-display text-4xl text-sindoor" data-count="850" data-suffix="+">0</dd></div>
+            <div><dt class="caption text-kajal/60">Happy homes</dt><dd class="font-display text-4xl text-sindoor" data-count="48" data-suffix="k">0</dd></div>
+          </dl>
+        </div>
+
+        <div class="relative mx-auto w-full max-w-md">
+          <div class="absolute -inset-4 arch border border-zari/60" aria-hidden="true"></div>
+          <div class="absolute -inset-8 arch border border-zari/25" aria-hidden="true"></div>
+          <div class="arch relative aspect-[3/4] bg-sandal shadow-lift tilt" data-tilt>
+            <img src="/images/hero-lehenga.jpg" alt="Crimson velvet lehenga with gold zari embroidery" class="w-full h-full object-cover" fetchpriority="high" />
+          </div>
+          <div class="absolute -left-4 bottom-10 bg-malmal rounded-2xl shadow-soft px-4 py-3 border border-zari/40 hidden sm:block">
+            <p class="caption text-kajal/60">Bridal edit</p>
+            <p class="font-display text-xl text-sindoor">Velvet &amp; Zari Lehenga</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="bg-sindoor-deep text-malmal py-4 border-y border-zari/50" aria-label="Crafts we celebrate">
+      <div class="marquee" id="marquee"></div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="max-w-7xl mx-auto px-4 pt-24">
+      <header class="text-center max-w-2xl mx-auto reveal">
+        <p class="caption text-mor">Shop by category</p>
+        <h2 class="font-display text-4xl sm:text-5xl text-sindoor-deep mt-2">Six ways to dress in heritage</h2>
+        <div class="zari-divider mt-5"><i></i></div>
+      </header>
+      <div id="catGrid" class="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5"></div>
+    </section>
+
+    <!-- PRODUCT GRID -->
+    <section id="shop" class="max-w-7xl mx-auto px-4 pt-28 scroll-mt-16">
+      <header class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 reveal">
+        <div>
+          <p class="caption text-mor">The edit</p>
+          <h2 class="font-display text-4xl sm:text-5xl text-sindoor-deep mt-2">Featured pieces</h2>
+        </div>
+        <label class="flex items-center gap-3 text-sm">
+          <span class="caption text-kajal/60">Sort</span>
+          <select id="sort" class="h-10 rounded-full bg-sandal/70 border border-zari/40 px-4">
+            <option value="">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+          </select>
+        </label>
+      </header>
+      <div id="chips" class="mt-8 flex gap-3 overflow-x-auto pb-2 -mx-4 px-4" role="group" aria-label="Filter by category"></div>
+      <p id="resultInfo" class="mt-4 text-sm text-kajal/60" aria-live="polite"></p>
+      <div id="grid" class="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-10 sm:gap-x-6"></div>
+    </section>
+
+    <!-- CRAFT STORY -->
+    <section id="craft" class="mt-28 bg-sindoor-deep text-malmal jaali">
+      <div class="max-w-7xl mx-auto px-4 py-20 grid lg:grid-cols-2 gap-14 items-center">
+        <div class="grid grid-cols-2 gap-4 order-2 lg:order-1">
+          <div class="arch aspect-[3/4] translate-y-8"><img src="/images/saree-banarasi.jpg" alt="Banarasi brocade pallu detail" class="w-full h-full object-cover" loading="lazy" /></div>
+          <div class="arch aspect-[3/4]"><img src="/images/dupatta-2.jpg" alt="Bandhani dupatta in vivid colours" class="w-full h-full object-cover" loading="lazy" /></div>
+        </div>
+        <div class="order-1 lg:order-2 reveal">
+          <p class="caption text-haldi">Our craft</p>
+          <h2 class="font-display text-4xl sm:text-5xl mt-3 leading-tight">Every thread has a <em class="text-haldi">hand</em> behind it.</h2>
+          <p class="mt-6 text-malmal/80 text-lg max-w-lg">We work directly with weaving clusters in Varanasi, Sambhalpur, Kutch and Jaipur. Fair wages, natural dyes where possible, and pieces made to be passed down.</p>
+          <ul class="mt-8 grid sm:grid-cols-2 gap-4 text-[.95rem]">
+            <li class="flex gap-3"><span class="text-haldi">✦</span> Direct-from-weaver sourcing</li>
+            <li class="flex gap-3"><span class="text-haldi">✦</span> Silk Mark &amp; Handloom Mark certified</li>
+            <li class="flex gap-3"><span class="text-haldi">✦</span> Custom blouse &amp; fall stitching</li>
+            <li class="flex gap-3"><span class="text-haldi">✦</span> Easy 7-day returns</li>
+          </ul>
+          <a href="#shop" class="btn btn-gold mt-10" data-magnet>Explore the weaves</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section id="newsletter" class="max-w-3xl mx-auto px-4 py-24 text-center reveal">
+      <p class="caption text-mor">The Rangreza journal</p>
+      <h2 class="font-display text-4xl sm:text-5xl text-sindoor-deep mt-2">Festive drops, before anyone else</h2>
+      <form id="newsForm" class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+        <label class="sr-only" for="email">Email</label>
+        <input id="email" type="email" required placeholder="you@example.com" class="h-12 flex-1 rounded-full bg-sandal/70 border border-zari/40 px-6" />
+        <button class="btn btn-primary" type="submit">Subscribe</button>
+      </form>
+      <p id="newsMsg" class="mt-3 text-sm text-mor h-5" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="bg-kajal text-malmal/80">
+    <div class="max-w-7xl mx-auto px-4 py-14 grid md:grid-cols-3 gap-10 text-sm">
+      <div>
+        <p class="font-display text-3xl text-malmal">Rangreza <span class="font-deva text-base text-zari">रंगरेज़</span></p>
+        <p class="mt-3 max-w-xs">Handcrafted ethnic wear for women. A demo storefront built with Node, Express and Tailwind.</p>
+      </div>
+      <div>
+        <p class="caption text-haldi mb-3">Shop</p>
+        <ul class="space-y-2"><li>Sarees</li><li>Lehengas &amp; Chaniya Choli</li><li>Kurtis &amp; Salwar Suits</li><li>Dupattas</li></ul>
+      </div>
+      <div>
+        <p class="caption text-haldi mb-3">Image credits</p>
+        <p>Photos via Wikimedia Commons under CC licences. <button id="creditsBtn" class="underline hover:text-haldi">View credits</button></p>
+      </div>
+    </div>
+    <div id="credits" class="hidden border-t border-white/10"><ul class="max-w-7xl mx-auto px-4 py-6 text-xs grid sm:grid-cols-2 gap-x-8 gap-y-1"></ul></div>
+    <p class="text-center text-xs py-5 border-t border-white/10">© 2026 Rangreza · Demo store, no real orders.</p>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div id="scrim" class="scrim fixed inset-0 bg-kajal/50 z-50"></div>
+  <aside id="drawer" class="drawer fixed top-0 right-0 h-full w-full max-w-md bg-malmal z-[60] shadow-lift flex flex-col" aria-label="Shopping cart" aria-hidden="true">
+    <div class="flex items-center justify-between px-6 h-16 border-b border-zari/30">
+      <h2 class="font-display text-2xl text-sindoor">Your bag</h2>
+      <button id="closeCart" class="h-10 w-10 rounded-full hover:bg-sandal text-xl" aria-label="Close cart">✕</button>
+    </div>
+    <ul id="cartItems" class="flex-1 overflow-y-auto px-6 py-4 divide-y divide-zari/20"></ul>
+    <div class="px-6 py-5 border-t border-zari/30 bg-sandal/50">
+      <div class="flex justify-between font-display text-2xl"><span>Subtotal</span><span id="cartTotal">₹0</span></div>
+      <button class="btn btn-primary w-full mt-4" id="checkout">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Checkout dialog -->
+  <dialog id="checkoutDlg" class="rounded-3xl p-0 w-[min(32rem,94vw)] bg-malmal text-kajal shadow-lift backdrop:bg-kajal/60">
+    <form id="checkoutForm" method="dialog" class="p-6 sm:p-8 space-y-4" novalidate>
+      <div class="flex items-center justify-between">
+        <h2 class="font-display text-3xl text-sindoor">Checkout</h2>
+        <button type="button" id="coClose" class="h-9 w-9 rounded-full hover:bg-sandal" aria-label="Close">✕</button>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-3 text-sm">
+        <label class="block">Full name<input name="name" required autocomplete="name" class="mt-1 w-full h-11 rounded-xl bg-sandal/60 border border-zari/40 px-3" /></label>
+        <label class="block">Phone<input name="phone" required inputmode="tel" autocomplete="tel" class="mt-1 w-full h-11 rounded-xl bg-sandal/60 border border-zari/40 px-3" /></label>
+        <label class="block sm:col-span-2">Email<input name="email" type="email" required autocomplete="email" class="mt-1 w-full h-11 rounded-xl bg-sandal/60 border border-zari/40 px-3" /></label>
+        <label class="block sm:col-span-2">Address<input name="address" required autocomplete="street-address" class="mt-1 w-full h-11 rounded-xl bg-sandal/60 border border-zari/40 px-3" /></label>
+        <label class="block">City<input name="city" required autocomplete="address-level2" class="mt-1 w-full h-11 rounded-xl bg-sandal/60 border border-zari/40 px-3" /></label>
+        <label class="block">Pincode<input name="pincode" required inputmode="numeric" maxlength="6" autocomplete="postal-code" class="mt-1 w-full h-11 rounded-xl bg-sandal/60 border border-zari/40 px-3" /></label>
+      </div>
+      <div class="flex gap-2 text-sm items-end">
+        <label class="block flex-1">Offer code<input name="coupon" placeholder="e.g. FESTIVE10" class="mt-1 w-full h-11 rounded-xl bg-sandal/60 border border-zari/40 px-3 uppercase" /></label>
+        <button type="button" id="applyCoupon" class="btn btn-ghost !h-11">Apply</button>
+      </div>
+      <p id="couponMsg" class="text-sm h-4" aria-live="polite"></p>
+      <fieldset class="flex gap-4 text-sm"><legend class="sr-only">Payment</legend>
+        <label class="flex items-center gap-2"><input type="radio" name="pay" value="cod" checked /> Cash on delivery</label>
+        <label class="flex items-center gap-2"><input type="radio" name="pay" value="upi" /> UPI on delivery</label>
+      </fieldset>
+      <dl class="border-t border-zari/30 pt-3 text-sm space-y-1" id="coSummary"></dl>
+      <p id="coError" class="text-sm text-kesar min-h-[1.25rem]" role="alert"></p>
+      <button class="btn btn-primary w-full" id="placeOrder" type="submit">Place order</button>
+    </form>
+    <div id="coDone" class="hidden p-10 text-center">
+      <p class="font-display text-4xl text-sindoor">Dhanyavaad!</p>
+      <p class="mt-3">Your order <strong id="coNumber"></strong> is placed.</p>
+      <button class="btn btn-primary mt-6" id="coOk">Continue shopping</button>
+    </div>
+  </dialog>
+
+  <script src="/js/effects.js?v=4"></script>
+  <script src="/js/app.js?v=4"></script>
+</body>
+</html>

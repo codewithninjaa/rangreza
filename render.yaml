@@ -1,0 +1,30 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+# SQLite lives on a persistent disk, which requires a paid instance type (starter or above).
+# On the free plan the filesystem is wiped on every deploy/restart, so orders and stock would be lost.
+services:
+  - type: web
+    name: rangreza-store
+    runtime: node
+    plan: starter
+    region: singapore          # closest to India; change if you prefer
+    buildCommand: npm ci && npm run build:css
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION      # node:sqlite needs Node >= 22.13
+        value: 24
+      - key: NODE_ENV
+        value: production
+      - key: DB_FILE
+        value: /var/data/store.db
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        sync: false            # you will be asked for this in the Render dashboard
+      - key: ADMIN_PASSWORD
+        sync: false            # min 8 chars; only used to create the admin on first start
+    disk:
+      name: store-data
+      mountPath: /var/data
+      sizeGB: 1

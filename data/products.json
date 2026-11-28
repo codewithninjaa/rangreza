@@ -1,0 +1,29 @@
+{
+  "categories": [
+    { "id": "saree",   "name": "Sarees",        "hi": "साड़ी",    "image": "saree-sambhalpuri" },
+    { "id": "lehenga", "name": "Lehengas",      "hi": "लहंगा",    "image": "hero-lehenga" },
+    { "id": "chaniya", "name": "Chaniya Choli", "hi": "चनिया चोली","image": "lehenga-choli" },
+    { "id": "kurti",   "name": "Kurtis",        "hi": "कुर्ती",   "image": "kurta-woman" },
+    { "id": "salwar",  "name": "Salwar Suits",  "hi": "सलवार",    "image": "salwar-2" },
+    { "id": "dupatta", "name": "Dupattas",      "hi": "दुपट्टा",  "image": "dupatta-1" }
+  ],
+  "products": [
+    { "id": 1,  "name": "Sambhalpuri Ikat Saree",       "category": "saree",   "fabric": "Handloom Cotton", "price": 4290,  "mrp": 5490,  "tag": "bestseller", "rating": 4.8, "image": "saree-sambhalpuri" },
+    { "id": 2,  "name": "Banarasi Brocade Saree",       "category": "saree",   "fabric": "Katan Silk",      "price": 12900, "mrp": 15900, "tag": "new",        "rating": 4.9, "image": "saree-banarasi" },
+    { "id": 3,  "name": "Bandhani Crepe Saree",         "category": "saree",   "fabric": "Crepe Silk",      "price": 5890,  "mrp": 7200,  "tag": "sale",       "rating": 4.6, "image": "saree-bandhani" },
+    { "id": 4,  "name": "Zardozi Embroidered Saree",    "category": "saree",   "fabric": "Organza",         "price": 8450,  "mrp": 8450,  "tag": "new",        "rating": 4.7, "image": "saree-embroidery" },
+    { "id": 5,  "name": "Classic Drape Saree",          "category": "saree",   "fabric": "Chanderi",        "price": 3690,  "mrp": 4590,  "tag": null,         "rating": 4.5, "image": "saree-woman" },
+    { "id": 6,  "name": "Crimson Velvet Bridal Lehenga","category": "lehenga", "fabric": "Velvet & Zari",   "price": 38900, "mrp": 46900, "tag": "bestseller", "rating": 4.9, "image": "hero-lehenga" },
+    { "id": 7,  "name": "Studded Festive Lehenga",      "category": "lehenga", "fabric": "Raw Silk",        "price": 21500, "mrp": 26000, "tag": "sale",       "rating": 4.7, "image": "lehenga-studded" },
+    { "id": 8,  "name": "Heritage Ghagra Ensemble",     "category": "lehenga", "fabric": "Mashru Silk",     "price": 17800, "mrp": 17800, "tag": null,         "rating": 4.6, "image": "ghagra-museum" },
+    { "id": 9,  "name": "Navratri Chaniya Choli",       "category": "chaniya", "fabric": "Mirror-work Cotton","price": 6990, "mrp": 8990, "tag": "bestseller", "rating": 4.8, "image": "lehenga-choli" },
+    { "id": 10, "name": "Kutchi Gagra Choli",           "category": "chaniya", "fabric": "Hand-embroidered", "price": 7590, "mrp": 9200, "tag": "new",        "rating": 4.7, "image": "gagra-choli" },
+    { "id": 11, "name": "Block-Print Cotton Kurti",     "category": "kurti",   "fabric": "Jaipur Cotton",   "price": 1490,  "mrp": 1990,  "tag": "sale",       "rating": 4.5, "image": "kurta-woman" },
+    { "id": 12, "name": "Rajasthani Gota Kurti Set",    "category": "kurti",   "fabric": "Rayon",           "price": 2290,  "mrp": 2290,  "tag": null,         "rating": 4.4, "image": "rajasthani" },
+    { "id": 13, "name": "Farshi Salwar Suit",           "category": "salwar",  "fabric": "Georgette",       "price": 4990,  "mrp": 6490,  "tag": "bestseller", "rating": 4.8, "image": "salwar-1" },
+    { "id": 14, "name": "Anarkali Salwar Kameez",       "category": "salwar",  "fabric": "Chanderi Silk",   "price": 5590,  "mrp": 6990,  "tag": "new",        "rating": 4.6, "image": "salwar-2" },
+    { "id": 15, "name": "Bandhani Silk Dupatta",        "category": "dupatta", "fabric": "Gajji Silk",      "price": 1890,  "mrp": 2390,  "tag": null,         "rating": 4.6, "image": "dupatta-1" },
+    { "id": 16, "name": "Phulkari Dupatta",             "category": "dupatta", "fabric": "Chinon",          "price": 2190,  "mrp": 2790,  "tag": "sale",       "rating": 4.7, "image": "dupatta-2" },
+    { "id": 17, "name": "Gota-Patti Wedding Dupatta",   "category": "dupatta", "fabric": "Net & Gota",      "price": 2990,  "mrp": 2990,  "tag": "new",        "rating": 4.5, "image": "dupatta-lady" }
+  ]
+}

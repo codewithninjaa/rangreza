@@ -1,0 +1,25 @@
+{
+  "name": "rangreza-store",
+  "version": "1.0.0",
+  "description": "Rangreza ethnic-wear store + admin panel",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/tailwind.css -o ./public/css/app.css --minify",
+    "postinstall": "npm run build:css",
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed:demo": "node server/seed-demo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
+    "tailwindcss": "^3.4.17"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
